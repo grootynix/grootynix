@@ -14,7 +14,7 @@
 
 # Hey, I'm Swastik Mukherjee 👋
 
-**Forward Security Deployed Engineer @ Flipkart**  
+**Forward Deployed Security Engineer @ Flipkart**  
 *Building AI that defends. Securing AI that scales.*
 
 [![Flipkart](https://img.shields.io/badge/Flipkart-Security%20Engineering-F6A623?style=flat-square&logo=flipkart&logoColor=white)](https://flipkart.com)
